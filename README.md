@@ -99,3 +99,7 @@ risk_monitor_agent/
 |   - Probability scores                             |
 +----------------------------------------------------+
 ```
+
+## Tools implemented(till now):
+
+1. **fetch_news**: Fetch latest cybersecurity news from RSS feeds, normalize the fetched articles and returns the list of dictionaries containing each article's data
