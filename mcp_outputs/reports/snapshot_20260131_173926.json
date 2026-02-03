@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "generated_at": "2026-01-31T17:39:26.784298",
+    "total_decisions": 15,
+    "memory_stats": {
+      "total_seen": 15,
+      "total_processed": 15,
+      "last_updated": "2026-01-31T17:23:44.014466"
+    }
+  },
+  "decisions": [
+    {
+      "title": "Mandiant Finds ShinyHunters-Style Vishing Attacks Stealing MFA to Breach SaaS Platforms",
+      "summary": "Google-owned Mandiant on Friday said it identified an \"expansion in threat activity\" that uses tradecraft consistent with extortion-themed attacks orchestrated by a financially motivated hacking group...",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/mandiant-finds-shinyhunters-using.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "critical cybersecurity incident": 0.3507397174835205,
+        "high risk vulnerability": 0.2635549306869507,
+        "informational news": 0.2339373677968979,
+        "moderate security issue": 0.1517680287361145
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:24.354666"
+    },
+    {
+      "title": "CERT Polska Details Coordinated Cyber Attacks on 30+ Wind and Solar Farms",
+      "summary": "CERT Polska, the Polish computer emergency response team, revealed that coordinated cyber attacks targeted more than 30 wind and photovoltaic farms, a private company from the manufacturing sector, an...",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/poland-attributes-december-cyber.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "informational news": 0.4012921452522278,
+        "critical cybersecurity incident": 0.26017484068870544,
+        "high risk vulnerability": 0.18664172291755676,
+        "moderate security issue": 0.1518913209438324
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:24.541976"
+    },
+    {
+      "title": "Researchers Uncover Chrome Extensions Abusing Affiliate Links and Stealing ChatGPT Access",
+      "summary": "Cybersecurity researchers have discovered malicious Google Chrome extensions that come with capabilities to hijack affiliate links, steal data, and collect OpenAI ChatGPT authentication tokens.\nOne of...",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/researchers-uncover-chrome-extensions.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "critical cybersecurity incident": 0.3167925477027893,
+        "high risk vulnerability": 0.26019418239593506,
+        "moderate security issue": 0.22648988664150238,
+        "informational news": 0.19652339816093445
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:24.722451"
+    },
+    {
+      "title": "China-Linked UAT-8099 Targets IIS Servers in Asia with BadIIS SEO Malware",
+      "summary": "Cybersecurity researchers have discovered a new campaign attributed to a China-linked threat actor known as UAT-8099 that took place between late 2025 and early 2026.\nThe activity, discovered by Cisco...",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/china-linked-uat-8099-targets-iis.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "critical cybersecurity incident": 0.31926223635673523,
+        "high risk vulnerability": 0.24898698925971985,
+        "moderate security issue": 0.22982248663902283,
+        "informational news": 0.20192834734916687
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:24.890373"
+    },
+    {
+      "title": "Badges, Bytes and Blackmail",
+      "summary": "Behind the scenes of law enforcement in cyber: what do we know about caught cybercriminals? What brought them in, where do they come from and what was their function in the crimescape?\n\nIntroduction: ...",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/badges-bytes-and-blackmail.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "critical cybersecurity incident": 0.37741726636886597,
+        "informational news": 0.30008581280708313,
+        "high risk vulnerability": 0.1716906875371933,
+        "moderate security issue": 0.1508062332868576
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:25.039853"
+    },
+    {
+      "title": "Ex-Google Engineer Convicted for Stealing AI Secrets for China Startup",
+      "summary": "A former Google engineer accused of stealing thousands of the company's confidential documents to build a startup in China has been convicted in the U.S., the Department of Justice (DoJ) announced Thu...",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/ex-google-engineer-convicted-for.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "high risk vulnerability": 0.2989688515663147,
+        "critical cybersecurity incident": 0.2687194049358368,
+        "informational news": 0.232214093208313,
+        "moderate security issue": 0.2000976949930191
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:25.224635"
+    },
+    {
+      "title": "SmarterMail Fixes Critical Unauthenticated RCE Flaw with CVSS 9.3 Score",
+      "summary": "SmarterTools has addressed two more security flaws in SmarterMail email software, including one critical security flaw that could result in arbitrary code execution.\nThe vulnerability, tracked as CVE-...",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/smartermail-fixes-critical.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "moderate security issue": 0.535295307636261,
+        "critical cybersecurity incident": 0.18429476022720337,
+        "high risk vulnerability": 0.15607087314128876,
+        "informational news": 0.12433905899524689
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:25.395241"
+    },
+    {
+      "title": "Two Ivanti EPMM Zero-Day RCE Flaws Actively Exploited, Security Updates Released",
+      "summary": "Ivanti has rolled out security updates to address two security flaws impacting Ivanti Endpoint Manager Mobile (EPMM) that have been exploited in zero-day attacks, one of which has been added by the U....",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/two-ivanti-epmm-zero-day-rce-flaws.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "critical cybersecurity incident": 0.3831808567047119,
+        "high risk vulnerability": 0.2635757625102997,
+        "moderate security issue": 0.2116249054670334,
+        "informational news": 0.141618549823761
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:25.598374"
+    },
+    {
+      "title": "Researchers Find 175,000 Publicly Exposed Ollama AI Servers Across 130 Countries",
+      "summary": "A new joint investigation by SentinelOne SentinelLABS, and Censys has revealed that the open-source artificial intelligence (AI) deployment has created a vast \"unmanaged, publicly accessible layer of ...",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/researchers-find-175000-publicly.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "moderate security issue": 0.2959643304347992,
+        "critical cybersecurity incident": 0.2776062786579132,
+        "informational news": 0.22228465974330902,
+        "high risk vulnerability": 0.20414482057094574
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:25.761182"
+    },
+    {
+      "title": "ThreatsDay Bulletin: New RCEs, Darknet Busts, Kernel Bugs & 25+ More Stories",
+      "summary": "This week\u2019s updates show how small changes can create real problems. Not loud incidents, but quiet shifts that are easy to miss until they add up. The kind that affects systems people rely on every da...",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/threatsday-bulletin-new-rces-darknet.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "informational news": 0.6584963798522949,
+        "moderate security issue": 0.12715420126914978,
+        "critical cybersecurity incident": 0.10765476524829865,
+        "high risk vulnerability": 0.10669458657503128
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:25.924255"
+    },
+    {
+      "title": "Survey of 100+ Energy Systems Reveals Critical OT Cybersecurity Gaps",
+      "summary": "A study by OMICRON has revealed widespread cybersecurity gaps in the operational technology (OT) networks of substations, power plants, and control centers worldwide. Drawing on data from more than 10...",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/survey-of-100-energy-systems-reveals.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "critical cybersecurity incident": 0.5299153923988342,
+        "high risk vulnerability": 0.180087611079216,
+        "informational news": 0.14537066221237183,
+        "moderate security issue": 0.14462623000144958
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:26.078683"
+    },
+    {
+      "title": "3 Decisions CISOs Need to Make to Prevent Downtime Risk in 2026",
+      "summary": "Beyond the direct impact of cyberattacks, enterprises suffer from a secondary but potentially even more costly risk: operational downtime, any amount of which translates into very real damage. That\u2019s ...",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/3-decisions-cisos-need-to-make-to.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "critical cybersecurity incident": 0.5651804804801941,
+        "high risk vulnerability": 0.17838561534881592,
+        "moderate security issue": 0.14471442997455597,
+        "informational news": 0.11171945184469223
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:26.249558"
+    },
+    {
+      "title": "SolarWinds Fixes Four Critical Web Help Desk Flaws With Unauthenticated RCE and Auth Bypass",
+      "summary": "SolarWinds has released security updates to address multiple security vulnerabilities impacting SolarWinds Web Help Desk, including four critical vulnerabilities that could result in authentication by...",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/solarwinds-fixes-four-critical-web-help.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "critical cybersecurity incident": 0.4765625298023224,
+        "moderate security issue": 0.2348812073469162,
+        "high risk vulnerability": 0.16819581389427185,
+        "informational news": 0.12036047875881195
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:26.428577"
+    },
+    {
+      "title": "Google Disrupts IPIDEA \u2014 One of the World\u2019s Largest Residential Proxy Networks",
+      "summary": "Google on Wednesday announced that it worked together with other partners to disrupt IPIDEA, which it described as one of the largest residential proxy networks in the world.\nTo that end, the company ...",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/google-disrupts-ipidea-one-of-worlds.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "critical cybersecurity incident": 0.28616783022880554,
+        "moderate security issue": 0.2450881004333496,
+        "high risk vulnerability": 0.23553980886936188,
+        "informational news": 0.23320424556732178
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:26.604019"
+    },
+    {
+      "title": "Fake Moltbot AI Coding Assistant on VS Code Marketplace Drops Malware",
+      "summary": "Cybersecurity researchers have flagged a new malicious Microsoft Visual Studio Code (VS Code) extension for Moltbot (formerly Clawdbot) on the official Extension Marketplace that claims to be a free a...",
+      "source": "The Hacker News",
+      "link": "https://thehackernews.com/2026/01/fake-moltbot-ai-coding-assistant-on-vs.html",
+      "action": "IGNORE",
+      "reason": "Duplicate item - suppressed",
+      "scores": {
+        "critical cybersecurity incident": 0.2945280075073242,
+        "informational news": 0.26335248351097107,
+        "high risk vulnerability": 0.22635418176651,
+        "moderate security issue": 0.21576529741287231
+      },
+      "is_duplicate": true,
+      "timestamp": "2026-01-31T17:39:26.783354"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+================================================================================
+RISK MONITOR ALERT - ESCALATE
+Generated: 2026-02-03T15:09:23.963868
+Total Items: 1
+================================================================================
+
+1. ⚡ Weekly Recap: Proxy Botnet, Office Zero-Day, MongoDB Ransoms, AI Hijacks & New Threats
+   Source: The Hacker News
+   Reason: Critical incident detected (score: 0.77)
+   Link: https://thehackernews.com/2026/02/weekly-recap-proxy-botnet-office-zero.html
+   Scores: Critical=0.77, High=0.06
+
